@@ -1,3 +1,10 @@
+<!-- PAI-SG-LINKS:BEGIN -->
+## Project Links
+
+- [Project Portal](https://statera-workshop.github.io/#repo-seg_semantic_cnn_pspnet)
+- [Statera Workshop Portal](https://statera-workshop.github.io/)
+<!-- PAI-SG-LINKS:END -->
+
 # SEG_Semantic_CNN_PSPNet
 
 **PSPNet - semantic segmentation (CNN) - training and test evaluation**
